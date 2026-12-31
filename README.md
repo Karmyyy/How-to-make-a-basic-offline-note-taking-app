@@ -1,5 +1,3 @@
-# How-to-make-a-basic-offline-note-taking-app
-A lightweight offline note-taking application built with Python and Tkinter.
 # Offline Notes v0.2
 
 A lightweight, offline note-taking application built with Python and Tkinter. Designed for simplicity, privacy, and everyday note-taking.
@@ -100,4 +98,20 @@ All notes are stored locally. No internet connection is required to use the appl
 
 ## Development
 
-This application was created as a personal learning project to explore Python, graphical user
+This application was created as a personal learning project to explore Python, graphical user interfaces, Linux, and software development with AI assistance.
+
+## Version History
+
+### v0.1
+- Initial graphical interface
+- Basic text editing
+- Open and save functionality
+
+### v0.2
+- Dedicated notes directory
+- Automatic directory creation
+- Platform-independent storage paths
+
+## Author
+
+Karmyyy
